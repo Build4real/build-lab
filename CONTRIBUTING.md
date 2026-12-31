@@ -15,3 +15,5 @@
 - Add a regression test for bugs; cover empty, invalid, and boundary inputs where applicable.
 - Record the exact test command and describe untested platform/production behavior.
 - Don't fabricate performance metrics, impact claims, organization support, or applicant outcomes.
+
+Participating contributors must be 18+. Public materials may be browsed subject to provider terms. Follow the [privacy policy](https://github.com/Build4real/.github/blob/main/PRIVACY.md). Do not request identifying data through public issues, use real government records, or enable personal-data intake or tracking without owner approval. Fixtures must be synthetic.

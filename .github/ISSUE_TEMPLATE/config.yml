@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy and safe participation
+    url: https://github.com/Build4real/.github/blob/main/PRIVACY.md
+    about: Public submissions only; never post identifying or confidential reports.

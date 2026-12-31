@@ -4,7 +4,7 @@ title: "[Project] "
 body:
   - type: markdown
     attributes:
-      value: "This issue is public. Do not include personal details, credentials or private records. A proposal does not imply acceptance."
+      value: "This issue is PUBLIC and may be copied or indexed. Only adults (18+) may submit. Never post personal/contact details, IDs, resumes, secrets, logs, confidential or real government records. Use synthetic fixtures only and licensed non-personal public references. See [privacy policy](https://github.com/Build4real/.github/blob/main/PRIVACY.md)."
   - type: textarea
     id: problem
     attributes:
@@ -32,3 +32,10 @@ body:
       description: What can you personally help with? No employment or funding promises.
     validations:
       required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I am 18 or older and confirm this submission is safe to publish without personal or confidential data.
+          required: true

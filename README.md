@@ -20,4 +20,8 @@ Everyone can use these materials for free. Our code is MIT-licensed; third-party
 
 ## Safety
 
-Use synthetic or properly licensed data, preserve secrets locally, and require human review for real-world actions. No job placement, funding, partnership, or production-deployment promises. Never publish applicant CVs, internal records, personal contact details, credentials or private datasets.
+Use synthetic fixtures and properly licensed non-personal references, preserve secrets locally, and require human review for real-world actions. No job placement, funding, partnership, or production-deployment promises. Never publish applicant CVs, internal records, personal contact details, credentials or private datasets.
+
+Read the [Build4Real privacy policy](https://github.com/Build4real/.github/blob/main/PRIVACY.md). Submissions are 18+ only; public learning materials remain browsable, subject to provider terms. Use synthetic fixtures only and licensed non-personal references. New personal-data collection or tracking is prohibited without owner approval and operational privacy safeguards.
+
+Track reviewed public starter issues on the [Build4Real Pipeline](https://github.com/orgs/Build4real/projects/1).
