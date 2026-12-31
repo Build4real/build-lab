@@ -11,6 +11,15 @@ A practical open-source incubator by [Build4Real](https://github.com/Build4real)
 - [Roadmap](ROADMAP.md) — milestones, not guaranteed delivery dates.
 - [Propose a project](https://github.com/Build4real/build-lab/issues/new?template=project.yml) or [submit a challenge](https://github.com/Build4real/build-lab/issues/new?template=challenge.yml).
 
+## Learning path to shipped projects
+
+[Browse the full beginner-to-advanced curriculum](https://github.com/Build4real/resources/blob/main/CURRICULUM.md) or filter by learning level on the [hub](https://build4real.github.io/hub.html#discover). Modules specify hands-on artifacts, prerequisite skills and acceptance tests.
+
+- [Intermediate ML training and evaluation](https://github.com/Build4real/build-lab/issues/9): reproducible local experiment, synthetic samples only.
+- [Advanced agent execution harness](https://github.com/Build4real/build-lab/issues/10): local mock agent, deterministic replay, explicit approvals and bounded execution.
+
+Agent runtime harnesses and CI/CD delivery harnesses are separate learning paths. Never use real accounts, arbitrary tool commands or customer data for exercises. Check the issue and existing claims before volunteering.
+
 ## Workflow
 
 `Proposed → Clarify → Ready → In progress → Review → Demo / Done`
