@@ -1,0 +1,34 @@
+name: Project proposal
+description: Define an open-source project and a testable first milestone.
+title: "[Project] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Do not include personal details, credentials or private records. A proposal does not imply acceptance."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and audience
+      description: Who benefits, and what is the current difficulty?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: First deliverable and acceptance tests
+      placeholder: Local demo command, expected behavior, tests, out of scope.
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Free/open-source stack and data license
+    validations:
+      required: true
+  - type: textarea
+    id: collaboration
+    attributes:
+      label: Skills needed and proposed maintenance
+      description: What can you personally help with? No employment or funding promises.
+    validations:
+      required: true

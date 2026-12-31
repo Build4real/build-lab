@@ -1,0 +1,43 @@
+name: Organization or community challenge
+description: Propose a public problem statement for collaborative prototyping.
+title: "[Challenge] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use only public, non-confidential information. Proposals are not endorsements, procurement commitments, sponsorships or partnerships."
+  - type: textarea
+    id: context
+    attributes:
+      label: Problem statement and intended beneficiaries
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Prototype scope and measurable acceptance criteria
+      description: Describe expected outputs, constraints, and a synthetic test case.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Permitted public or synthetic data and licensing
+      description: Link official public sources, if relevant. Do not attach private records.
+    validations:
+      required: true
+  - type: textarea
+    id: ownership
+    attributes:
+      label: Public collaboration plan
+      description: State what you can clarify, review or maintain. Do not disclose personal contacts or claim unverified organization authorization.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I understand this is a public proposal and does not establish an organization partnership, contract or delivery commitment.
+          required: true
+        - label: No private data, credentials or confidential materials are included.
+          required: true
