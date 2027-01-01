@@ -5,6 +5,8 @@ A practical open-source incubator by [Build4Real](https://github.com/Build4real)
 ## Start here
 
 - [CSV Quality CLI](reference/csv-quality/README.md) — a runnable, dependency-free reference contribution.
+- [Local MCP starter](reference/mcp-starter/README.md) — run a read-only MCP server and verify tool contracts through the SDK client.
+- [Agent Skills pack](skills/README.md) — four portable, evidence-first development workflows.
 - [Project briefs](briefs/README.md) — four original starter projects with acceptance tests.
 - [Source-backed problem library](https://github.com/Build4real/resources/blob/main/data/catalog.json) — global SDG, India and independent engineering briefs with provenance and synthetic acceptance criteria. [Browse all briefs and events on Build4Real](https://build4real.github.io/hub.html#discover).
 - [Contribution guide](CONTRIBUTING.md) — choose a task, make a PR, and demonstrate results.
