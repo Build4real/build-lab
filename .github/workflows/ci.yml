@@ -45,6 +45,7 @@ jobs:
       - name: Validate skill pack
         run: python -m unittest discover -s skills -v
       - name: Install hash-locked MCP SDK dependencies
-        run: python -m pip install --require-hashes --only-binary=:all: -r reference/mcp-starter/requirements.txt
+        run: |
+          python -m pip install --require-hashes --only-binary=:all: -r reference/mcp-starter/requirements.txt
       - name: Verify local MCP contract
         run: python -m unittest discover -s reference/mcp-starter/tests -v
