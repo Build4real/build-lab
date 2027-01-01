@@ -4,7 +4,7 @@
 
 **Problem:** A team receives a spreadsheet export and needs consistent quality signals before further processing. Work with fictional inventory or events only.
 
-**Deliver:** CLI returning JSON counts and safe exit codes; README; regression tests. Use Python 3.10+, standard-library csv, argparse and unittest.
+**Deliver:** CLI returning JSON counts and safe exit codes; README; regression tests. Use Python 3.12+, standard-library csv, argparse and unittest.
 
 **Acceptance tests:**
 - Valid CSV returns zero and accurate row/column counts.

@@ -1,6 +1,6 @@
 # Local CSV quality CLI
 
-Dependency-free Python 3.10+. No accounts, paid API, or network requests. The report contains counts only and does not print values or alter the file.
+Dependency-free Python 3.12+. CI checks Python 3.12 and 3.15; other projects may have different requirements. No accounts, paid API, or network requests. The report contains counts only and does not print values or alter the file.
 
 From the root of this repository:
 
