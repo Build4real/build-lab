@@ -1,0 +1,5 @@
+id,item,qty,price,recorded_on
+A1,Notebook,three,4.50,2026-01-15
+A2,Pencil,12,NaN,2026-02-30
+A3,Folder,-2,-1.25,2026-03-01
+A4,Marker,4.5,2.00,2026-13-01
